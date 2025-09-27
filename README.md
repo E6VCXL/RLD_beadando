@@ -1,7 +1,7 @@
 # Python projekt – Rajzoló alkalmazás
 
 ## Hallgató
-Név: **RLD** (E6VCXL)
+Név: **RADOVICS LÁSZLÓ DÁVID** (E6VCXL)
 
 ## Feladat leírása
 Egyszerű grafikus alkalmazás `tkinter` használatával, ahol a felhasználó
